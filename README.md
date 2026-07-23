@@ -77,7 +77,7 @@ Clover Park Technical College
 
 ## Certifications and Training
 
-- CompTIA Security+ — In Progress
+- CompTIA Security+, Network+, A+ 2012
 - AWS Academy Cloud Foundations
 - Cisco CCNA: Introduction to Networks
 - Computer Help Desk Technician
